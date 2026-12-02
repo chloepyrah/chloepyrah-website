@@ -1010,3 +1010,15 @@ body[class*="page-case-"] .stat-row .cp-stat-value { font-size: 64px; }
 .ih-adpanel .ih-ad-media { aspect-ratio: auto; min-height: 120px; }
 @media (max-width: 1000px) { .ih-tiles-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ih-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .ih-tiles-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Regional hub page: full-width text, each view in its own pastel box */
+.page-case-regional-hub .cs-block > p, .page-case-regional-hub .cs-intro { max-width: none; }
+.cs-box { padding: 40px; border-radius: 24px; gap: 16px; }
+.cs-box .cs-h { color: var(--ink) !important; }
+.cs-box-blue { background: var(--blue-light); }
+.cs-box-teal { background: var(--teal-light); }
+.cs-box-olive { background: var(--olive-light); }
+.cs-box-sky { background: var(--sky); }
+.cs-box-linen { background: var(--linen); }
+.cs-box .dash-win { box-shadow: var(--shadow-rest); }
+@media (max-width: 640px) { .cs-box { padding: 20px 14px; border-radius: 18px; } }
